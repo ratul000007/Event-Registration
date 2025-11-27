@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FutureTech Conference 2025 — Register</title>
+  <meta name="description" content="FutureTech Conference — AI, Web Development & Startups. Register now." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero">FutureTech 2025</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#speakers">Speakers</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#register" class="btn small">Register</a>
+      </nav>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">☰</button>
+      <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero" role="banner">
+      <div class="container hero-inner">
+        <div class="hero-card glass tilt-card" data-tilt>
+          <div class="hero-left">
+            <h1>FutureTech Conference 2025</h1>
+            <p class="lead">One day of talks, workshops, and networking on AI, modern web, and startups.</p>
+
+            <ul class="meta">
+              <li>📅 Dec 1, 2025</li>
+              <li>📍 Dhaka, Bangladesh (Hybrid)</li>
+            </ul>
+
+            <div class="countdown" role="timer" aria-live="polite">
+              <div><span id="days">00</span><small>Days</small></div>
+              <div><span id="hours">00</span><small>Hours</small></div>
+              <div><span id="minutes">00</span><small>Minutes</small></div>
+              <div><span id="seconds">00</span><small>Seconds</small></div>
+            </div>
+
+            <div class="hero-cta">
+              <a href="#register" class="btn">Register Now</a>
+              <a href="#schedule" class="btn ghost">See Schedule</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="floating-shape s1"></div>
+            <div class="floating-shape s2"></div>
+            <img src="https://images.unsplash.com/photo-1554475901-4538ddfbccc2?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" 
+                 alt="Abstract tech background" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about" data-animate>
+      <div class="container">
+        <h2>About the Event</h2>
+        <p class="muted">A curated conference with hands-on workshops, panel talks, and networking designed for devs, founders, and product teams.</p>
+
+        <div class="grid cards">
+          <article class="card glass tilt-card" data-tilt>
+            <h3>AI & Automation</h3>
+            <p>Latest trends, ethics, and production-ready AI workflows.</p>
+          </article>
+          <article class="card glass tilt-card" data-tilt>
+            <h3>Web Dev Deep Dive</h3>
+            <p>Modern tooling, performance, and practical patterns.</p>
+          </article>
+          <article class="card glass tilt-card" data-tilt>
+            <h3>Startups & Growth</h3>
+            <p>Founder panels, fundraising tips and product-market fit stories.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPEAKERS -->
+    <section id="speakers" class="section speakers" aria-labelledby="speakers-title">
+      <div class="container">
+        <h2 id="speakers-title">Speakers</h2>
+        <p class="muted">Meet the experts leading sessions and workshops.</p>
+
+        <div class="carousel" data-animate>
+          <button class="carousel-btn prev" aria-label="Previous speaker">‹</button>
+          <div class="carousel-track" id="speaker-track">
+            <article class="speaker-card tilt-card" tabindex="0" aria-label="Sarah Mitchell — AI Researcher" data-tilt>
+              <img src="https://i.pravatar.cc/300?img=12" alt="Sarah Mitchell portrait" loading="lazy">
+              <h3>Sarah Mitchell</h3>
+              <p class="muted">AI Researcher</p>
+            </article>
+            <article class="speaker-card tilt-card" tabindex="0" aria-label="Emily Carter — Full-Stack Developer" data-tilt>
+              <img src="https://i.pravatar.cc/300?img=32" alt="Emily Carter portrait" loading="lazy">
+              <h3>Emily Carter</h3>
+              <p class="muted">Full-Stack Developer</p>
+            </article>
+            <article class="speaker-card tilt-card" tabindex="0" aria-label="Ravi Singh — Founder" data-tilt>
+              <img src="https://i.pravatar.cc/300?img=5" alt="Ravi Singh portrait" loading="lazy">
+              <h3>Ravi Singh</h3>
+              <p class="muted">Founder, StartupX</p>
+            </article>
+          </div>
+          <button class="carousel-btn next" aria-label="Next speaker">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHEDULE -->
+    <section id="schedule" class="section schedule" data-animate>
+      <div class="container">
+        <h2>Schedule</h2>
+        <ol class="timeline">
+          <li>
+            <time>09:00 — Doors Open</time>
+            <h4>Registration & Networking</h4>
+            <p class="muted">Coffee and light breakfast.</p>
+          </li>
+          <li>
+            <time>10:00 — Opening Keynote</time>
+            <h4>Future of AI</h4>
+            <p class="muted">By Sarah Mitchell</p>
+          </li>
+          <li>
+            <time>11:30 — Workshop</time>
+            <h4>Hands-on Web Performance</h4>
+            <p class="muted">Bring your laptop.</p>
+          </li>
+          <li>
+            <time>14:00 — Panel</time>
+            <h4>Startups & Growth</h4>
+            <p class="muted">Founders discuss scaling.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- REGISTER -->
+    <section id="register" class="section register" aria-labelledby="register-title" data-animate>
+      <div class="container">
+        <h2 id="register-title">Register</h2>
+        <p class="muted">Secure your seat — limited capacity</p>
+
+        <div class="register-layout">
+          <form id="reg-form" class="form glass" action="https://formspree.io/f/YOUR_ID" method="POST" novalidate>
+            <div class="form-row">
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" required>
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required>
+            </div>
+            <div class="form-row">
+              <label for="phone">Phone (optional)</label>
+              <input id="phone" name="phone" type="tel">
+            </div>
+            <div class="form-row">
+              <label for="ticket">Ticket type</label>
+              <select id="ticket" name="ticket">
+                <option>General — Free</option>
+                <option>Workshop Pass — 500 BDT</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn">Join Event</button>
+            <div id="form-feedback" role="status" aria-live="polite" class="form-feedback" hidden></div>
+          </form>
+
+          <aside class="register-info glass">
+            <h3>What to expect</h3>
+            <ul>
+              <li>Network with peers</li>
+              <li>Hands-on workshops</li>
+              <li>Certificate of participation</li>
+            </ul>
+            <p class="muted">Questions? <a href="mailto:info@futuretech.com">info@futuretech.com</a></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section faq" data-animate>
+      <div class="container">
+        <h2>FAQ</h2>
+        <div class="accordion">
+          <div class="item">
+            <button class="q" aria-expanded="false">Is the event free?</button>
+            <div class="a" hidden><p>Yes — general admission is free. Some workshops are paid.</p></div>
+          </div>
+          <div class="item">
+            <button class="q" aria-expanded="false">Will sessions be recorded?</button>
+            <div class="a" hidden><p>Selected sessions will be recorded and shared with attendees.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 FutureTech Conference · <a href="mailto:info@futuretech.com">info@futuretech.com</a></p>
+      <p class="muted small">Built with HTML, CSS, and vanilla JS — mobile-first.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
