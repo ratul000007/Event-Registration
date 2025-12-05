@@ -223,6 +223,7 @@ html { scroll-behavior:smooth; }
 
 :root[data-theme='dark'] .btn.ghost {
   color: var(--accent);
+  color: #fff; /* White text */
   border-color: rgba(108,99,255,0.3);
 }
 
